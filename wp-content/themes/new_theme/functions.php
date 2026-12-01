@@ -232,3 +232,9 @@ function add_custom_floating_menu_script() {
     wp_enqueue_script('custom-floating-menu', get_template_directory_uri() . '/js/custom-floating-menu.js', array(), '1.0', true);
 }
 add_action('wp_enqueue_scripts', 'add_custom_floating_menu_script');
+
+// Referral code capture (?ref=CODE) for the booking forms, see js/booking-referral.js
+function interlook_enqueue_booking_referral_script() {
+    wp_enqueue_script('interlook-booking-referral', get_template_directory_uri() . '/js/booking-referral.js', array(), '1.0', true);
+}
+add_action('wp_enqueue_scripts', 'interlook_enqueue_booking_referral_script');

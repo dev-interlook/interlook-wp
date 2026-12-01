@@ -54,6 +54,11 @@ get_header(); ?>
                 <small id="kodePromoHelp" class="form-text text-muted">Kosongkan saja jika tidak memiliki kode promo.</small>
               </div>
               <div class="form-group col-md-12">
+                <label for="kodeReferral">Kode Referral</label>
+                <input type="text" id="kodeReferral" name="referral_code" maxlength="32" aria-describedby="kodeReferralHelp">
+                <small id="kodeReferralHelp" class="form-text text-muted">Kosongkan saja jika tidak memiliki kode referral.</small>
+              </div>
+              <div class="form-group col-md-12">
                 <label for="namaLengkap">Nama Lengkap <span class="required">*</span></label>
                 <input type="text" id="namaLengkap" aria-describedby="namaLengkapHelp">
               </div>
@@ -159,6 +164,7 @@ get_header(); ?>
       
       const formData = new FormData();
       formData.append('kode_promo', document.getElementById('kodePromo').value);
+      formData.append('kode_referral', document.getElementById('kodeReferral').value.trim());
       formData.append('nama_lengkap', document.getElementById('namaLengkap').value);
       formData.append('email', document.getElementById('email').value);
       formData.append('nomor_telepon', document.getElementById('nomorTelepon').value);
