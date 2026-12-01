@@ -48,12 +48,12 @@ get_header(); ?>
 				<div class="row">
 					<div class="col-md-12">
             <form class="static-booking-form row">
-              <div class="form-group col-md-12">
+              <div class="form-group col-md-6">
                 <label for="kodePromo">Kode Promo</label>
                 <input type="text" id="kodePromo" aria-describedby="kodePromoHelp">
                 <small id="kodePromoHelp" class="form-text text-muted">Kosongkan saja jika tidak memiliki kode promo.</small>
               </div>
-              <div class="form-group col-md-12">
+              <div class="form-group col-md-6">
                 <label for="kodeReferral">Kode Referral</label>
                 <input type="text" id="kodeReferral" name="referral_code" maxlength="32" aria-describedby="kodeReferralHelp">
                 <small id="kodeReferralHelp" class="form-text text-muted">Kosongkan saja jika tidak memiliki kode referral.</small>
